@@ -13,5 +13,3 @@ get-process -name notepad -FileVersionInfo
 
  start-process -filepath 'C:\Program Files\Microsoft Office\'
 
-
- 
